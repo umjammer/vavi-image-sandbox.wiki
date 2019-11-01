@@ -27,10 +27,8 @@ TODO
 
 パラメータは一番下のステータスバーに表示されるのでそれをコピペして `mogrify` するなりして下さい。
 
-[MavenAntTasks](https://github.com/umjammer/umjammer/wiki/MavenAntTasks)に依存しています。
-
 ```shell
 $ git clone https://github.com/umjammer/vavi-image-sandbox.git
 $ cd vavi-image-sandbox
-$ ant magick -Dmagick.in=your_image.jpg
+$ mvn -P magick exec:java -Dexec.args=your_image.jpg
 ```
