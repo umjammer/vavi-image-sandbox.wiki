@@ -3,25 +3,27 @@
 スキャン画像の修正を ImageMagick で行いたい場合パラメータをいちいち変えて試してみるの面倒ですよね。
 ボタンやスライダーでいい感じのパラメータを決めることができます。
 
-黄ばみ削除の場合
+#### 黄ばみ削除の場合
 
 - `channel RED separate` をチェック
 
-裏写り削除の場合
+#### 裏写り削除の場合
 
 - `modulatoin` をトーンが消えないギリギリまで上げていく
 - 全体的に薄くなった場合は `normalize` をチェック
 
-色が薄くなっている場合
+#### 色が薄くなっている場合
 
 - `normalize` や `auto level` が効かない場合
 - `gamma` をチェック
 - スライダーの値を下げていく
 
-TODO
+#### TODO
 
 - 濃いトーン内の裏写り
 - モアレ消し （http://www.fmwconcepts.com/imagemagick/notch/index.php ）
+
+#### Usage
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/52807817@N00/38266839241/in/datetaken-public/" title="imagemagickfilter"><img src="https://farm5.staticflickr.com/4554/38266839241_6edf78886f_z.jpg" width="640" height="328" alt="imagemagickfilter"></a>
 
@@ -32,3 +34,7 @@ $ git clone https://github.com/umjammer/vavi-image-sandbox.git
 $ cd vavi-image-sandbox
 $ mvn -P magick exec:java -Dexec.args=your_image.jpg
 ```
+
+#### Program
+
+https://github.com/umjammer/vavi-image-sandbox/blob/master/src/test/java/t146_11.java
