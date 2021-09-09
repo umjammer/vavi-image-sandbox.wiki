@@ -32,7 +32,7 @@
 ```shell
 $ git clone https://github.com/umjammer/vavi-image-sandbox.git
 $ cd vavi-image-sandbox
-$ mvn -P magick exec:java -Dexec.args=your_image.jpg
+$ mvn -P magick test-compile exec:java -Dexec.args=your_image.jpg
 ```
 
 #### Program
