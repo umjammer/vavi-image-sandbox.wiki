@@ -22,7 +22,29 @@
 
 - 濃いトーン内の裏写り
 - モアレ消し （http://www.fmwconcepts.com/imagemagick/notch/index.php ）
+- level (to thicken black)
 
+```
+ -level 10,100%
+
+ # 10% = (gimp:level:low-input / gimp:level:high-input) * 100
+```
+
+- constant (to thicken black)
+
+```
+ -contrast-stretch 0.6%x0.6%
+
+ # 0.6%x0.6% is magic number
+```
+
+- auto deskew
+
+```
+ -deskew 40% -gravity center -crop 100%x100%+0+0
+
+ # 40% is magic number
+```
 #### Usage
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/52807817@N00/38266839241/in/datetaken-public/" title="imagemagickfilter"><img src="https://farm5.staticflickr.com/4554/38266839241_6edf78886f_z.jpg" width="640" height="328" alt="imagemagickfilter"></a>
@@ -32,7 +54,7 @@
 ```shell
 $ git clone https://github.com/umjammer/vavi-image-sandbox.git
 $ cd vavi-image-sandbox
-$ mvn -P magick test-compile exec:java -Dexec.args='"your_image.jpg"'
+$ mvn -o -P magick test-compile exec:java -Dexec.args='"your_image.jpg"'
 ```
 
 #### Program
