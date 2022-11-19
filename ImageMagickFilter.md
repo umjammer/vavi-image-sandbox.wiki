@@ -3,6 +3,8 @@
 スキャン画像の修正を ImageMagick で行いたい場合パラメータをいちいち変えて試してみるの面倒ですよね。
 ボタンやスライダーでいい感じのパラメータを決めることができます。
 
+## How To
+
 #### 黄ばみ削除の場合
 
 - `channel RED separate` をチェック
@@ -18,7 +20,7 @@
 - `gamma` をチェック
 - スライダーの値を下げていく
 
-#### TODO
+## TODO
 
 - 濃いトーン内の裏写り
 - モアレ消し （http://www.fmwconcepts.com/imagemagick/notch/index.php ）
@@ -45,7 +47,8 @@
 
  # 40% is magic number
 ```
-#### Usage
+
+## Usage
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/52807817@N00/38266839241/in/datetaken-public/" title="imagemagickfilter"><img src="https://farm5.staticflickr.com/4554/38266839241_6edf78886f_z.jpg" width="640" height="328" alt="imagemagickfilter"></a>
 
@@ -57,6 +60,12 @@ $ cd vavi-image-sandbox
 $ mvn -o -P magick test-compile exec:java -Dexec.args='"your_image.jpg"'
 ```
 
-#### Program
+ファイル指定なしであとから DnD しても OK
 
-https://github.com/umjammer/vavi-image-sandbox/blob/master/src/test/java/t146_11.java
+```
+$ mvn -o -P magick test-compile exec:java'
+```
+
+## Program
+
+https://github.com/umjammer/vavi-image-sandbox/blob/master/src/test/java/ImageMagickFilter.java
