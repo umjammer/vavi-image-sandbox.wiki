@@ -22,7 +22,7 @@
 
 ## TODO
 
-- 濃いトーン内の裏写り
+- [濃いトーン内の裏写り](https://www.gimp-forum.net/Thread-Make-a-scan-document-look-flat-remove-shadows#:~:text=Gimp%20version%3A%202.10-,%235,-08%2D25%2D2020)
 - モアレ消し （http://www.fmwconcepts.com/imagemagick/notch/index.php ）
 - level (to thicken black)
 
