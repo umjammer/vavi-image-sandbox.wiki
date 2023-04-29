@@ -32,7 +32,7 @@
  # 10% = (gimp:level:low-input / gimp:level:high-input) * 100
 ```
 
-- constant (to thicken black)
+- contrast (to thicken black)
 
 ```
  -contrast-stretch 0.6%x0.6%
