@@ -49,7 +49,10 @@
 ```
 
 - preprocess for compression (ML)
+  - https://github.com/YannickStruempler/LearnedJPEG
+  - https://github.com/spicysquidmedia/ai-image-preprocessor
 - denoise for scanned image (ML)
+  - https://github.com/faceplugin/CleanOCR
 
 
 ## Usage
