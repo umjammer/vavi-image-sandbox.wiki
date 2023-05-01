@@ -48,6 +48,10 @@
  # 40% is magic number
 ```
 
+- preprocess for compression (ML)
+- denoise for scanned image (ML)
+
+
 ## Usage
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/52807817@N00/38266839241/in/datetaken-public/" title="imagemagickfilter"><img src="https://farm5.staticflickr.com/4554/38266839241_6edf78886f_z.jpg" width="640" height="328" alt="imagemagickfilter"></a>
