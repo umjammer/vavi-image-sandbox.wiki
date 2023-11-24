@@ -15,7 +15,7 @@ $ pip install -r requirements.txt
 ### create mask
 
  * at gimp (there might be better way)
-   * crop watermark as tight (small) as possible
+   * crop watermark as tight (small) as possible (cropped hight needs at least 35? pixel (failed with 32))
    * make it gray scale
    * apply gamma to it max
    * make it b&w
